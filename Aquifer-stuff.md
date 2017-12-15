@@ -1,0 +1,1 @@
+1) When we specify the default table number for aqutab, we do not need to specify aqutab keyword
